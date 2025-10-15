@@ -1,0 +1,44 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Unreal Project/Assigment8/Content/Blueprint/BP_MyGameMode.uasset",
+				"C:/Unreal Project/Assigment8/Content/Blueprint/BP_MyCharacter.uasset",
+				"C:/Unreal Project/Assigment8/Content/Blueprint/BP_MyPlayerController.uasset",
+				"C:/Unreal Project/Assigment8/Content/Input/IA_Move.uasset",
+				"C:/Unreal Project/Assigment8/Content/Input/IA_Jump.uasset",
+				"C:/Unreal Project/Assigment8/Content/Input/IA_Look.uasset",
+				"C:/Unreal Project/Assigment8/Content/Input/IA_Sprint.uasset",
+				"C:/Unreal Project/Assigment8/Content/Input/IMC_Character.uasset",
+				"C:/Unreal Project/Assigment8/Content/Blueprint/ABP_Sparta.uasset",
+				"C:/Unreal Project/Assigment8/Content/Blueprint/BP_HealingItem.uasset",
+				"C:/Unreal Project/Assigment8/Content/Blueprint/BP_BigCoinItem.uasset",
+				"C:/Unreal Project/Assigment8/Content/Blueprint/BP_MineItem.uasset",
+				"C:/Unreal Project/Assigment8/Content/Blueprint/BP_SmallCoinItem.uasset",
+				"C:/Unreal Project/Assigment8/Content/Maps/AdvancedLevel.umap",
+				"C:/Unreal Project/Assigment8/Content/Maps/BasicLevel.umap",
+				"C:/Unreal Project/Assigment8/Content/Maps/IntermediateLevel.umap",
+				"C:/Unreal Project/Assigment8/Content/Blueprint/BP_SpawnVolume.uasset",
+				"C:/Unreal Project/Assigment8/Content/DataTables/BasicLevelSpawnTable.uasset",
+				"C:/Unreal Project/Assigment8/Content/DataTables/AdvancedLevellSpawnTable.uasset",
+				"C:/Unreal Project/Assigment8/Content/DataTables/IntermediateLevellSpawnTable.uasset",
+				"C:/Unreal Project/Assigment8/Content/Blueprint/BP_MyGameState.uasset",
+				"C:/Unreal Project/Assigment8/Content/Blueprint/BP_MyGameInstance.uasset",
+				"C:/Unreal Project/Assigment8/Content/UI/WBP_HUD.uasset",
+				"C:/Unreal Project/Assigment8/Content/UI/WBP_Mainmenu.uasset",
+				"C:/Unreal Project/Assigment8/Content/Maps/MenuLevel.umap",
+				"C:/Unreal Project/Assigment8/Content/UI/WBP_HP.uasset",
+				"C:/Unreal Project/Assigment8/Content/Maps/MainLevel.umap",
+				"C:/Unreal Project/Assigment8/Content/Blueprint/ItemSpawnTable.uasset",
+				"C:/Unreal Project/Assigment8/Content/DataTables/ItemSpawnTable.uasset",
+				"C:/Unreal Project/Assigment8/Content/Resources/Maps/AdvancedLevel.umap",
+				"C:/Unreal Project/Assigment8/Content/Resources/Maps/BasicLevel.umap",
+				"C:/Unreal Project/Assigment8/Content/Resources/Maps/IntermediateLevel.umap",
+				"C:/Unreal Project/Assigment8/Content/Blueprint/APB_Character.uasset"
+			]
+		}
+	]
+}

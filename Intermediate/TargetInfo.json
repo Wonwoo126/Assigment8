@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "Assigment8",
+			"Path": "..\\Source\\Assigment8.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "Assigment8Editor",
+			"Path": "..\\Source\\Assigment8Editor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}
